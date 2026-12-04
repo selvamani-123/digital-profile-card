@@ -1,0 +1,38 @@
+h1 {
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 44px;
+    text-align: center;
+    text-shadow: 0px 0px 20px rgb(28, 194, 220);
+}
+
+.about {
+
+    border: 5px solid rgb(29, 201, 220);
+    height: 600px;
+    width: 300px;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.about img {
+    margin-left: 20px;
+    border: 5px solid rgb(13, 115, 115);
+    box-sizing: border-box;
+    border-radius: 100px;
+}
+
+.about p {
+    display: flex;
+    border: 3px solid rgb(31, 193, 198);
+    margin-left: 20px;
+    padding: 5px;
+    box-shadow: 0px -2px 4px rgb(46, 184, 189);
+    border-radius: 10px;
+    width: 87px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+}
